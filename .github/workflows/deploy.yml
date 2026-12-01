@@ -42,6 +42,8 @@ jobs:
           cp -r portfolio/portfolio-website/public/. _site/
           cp -r portfolio/portfolio-inner-site/build/. _site/os/
           cp _site/os/index.html _site/os/404.html
+          # Stable, hash-free resume link at the site root
+          cp portfolio/portfolio-inner-site/public/Aryan_Jalota_Resume.pdf _site/Aryan_Jalota_Resume.pdf
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

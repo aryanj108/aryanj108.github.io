@@ -127,6 +127,56 @@ const SoftwareProjects: React.FC<SoftwareProjectsProps> = (props) => {
                 </ul>
             </div>
 
+            {/* ── Autonomous Driving GPU Performance Benchmark ───────────── */}
+            <div className="text-block">
+                <h2>Autonomous Driving GPU Performance Benchmark</h2>
+                <br />
+                <p>
+                    <i>
+                        C++ &middot; CUDA &middot; PyTorch &middot; NVIDIA
+                        Alpamayo-R1 &middot; AlpaSim
+                    </i>
+                </p>
+                <br />
+                <p>
+                    A GPU benchmark for autonomous-driving inference built
+                    around NVIDIA's 10B-parameter Alpamayo-R1
+                    vision-language-action model. I profiled it end to end on
+                    an RTX 4090 to see where time and memory go and how
+                    precision choices trade off against accuracy.
+                </p>
+                <br />
+                <ul>
+                    <li>
+                        <p>
+                            Integrated NVIDIA's 10B-parameter Alpamayo-R1
+                            vision-language-action model into a multi-camera
+                            autonomous-driving evaluation pipeline, processing
+                            500+ driving clips and evaluating predicted
+                            trajectories against ground-truth waypoints.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Implemented custom CUDA C++ kernels and profiled GPU
+                            execution on an RTX 4090 using Nsight Systems,
+                            Nsight Compute, and PyTorch Profiler to identify
+                            kernel execution, memory-transfer, and inference
+                            bottlenecks.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Benchmarked FP32, FP16, and BF16 inference across
+                            batch configurations, measuring latency, throughput
+                            (clips/sec), peak GPU memory, and ADE/FDE
+                            trajectory prediction error to characterize
+                            precision and performance tradeoffs.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
             {/* ── Distributed Lakehouse Analytics Platform ───────────────── */}
             <div className="text-block">
                 <h2>Distributed Lakehouse Analytics Platform</h2>

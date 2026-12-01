@@ -48,6 +48,7 @@ import codex from '../../assets/icons/skills/codex.svg';
 import githubcopilot from '../../assets/icons/skills/githubcopilot.svg';
 import cursor from '../../assets/icons/skills/cursor.svg';
 import modelcontextprotocol from '../../assets/icons/skills/modelcontextprotocol.svg';
+import pytest from '../../assets/icons/skills/pytest.svg';
 
 // Concept icons (Material Symbols, tinted to each skill's accent color)
 import sql from '../../assets/icons/skills/sql.svg';
@@ -75,6 +76,15 @@ import aiagents from '../../assets/icons/skills/aiagents.svg';
 import functioncalling from '../../assets/icons/skills/functioncalling.svg';
 import aitooluse from '../../assets/icons/skills/aitooluse.svg';
 import oauth2 from '../../assets/icons/skills/oauth2.svg';
+import cudakernels from '../../assets/icons/skills/cudakernels.svg';
+import cudaevents from '../../assets/icons/skills/cudaevents.svg';
+import gpuprofiling from '../../assets/icons/skills/gpuprofiling.svg';
+import lowprecision from '../../assets/icons/skills/lowprecision.svg';
+import multithreading from '../../assets/icons/skills/multithreading.svg';
+import visionlanguage from '../../assets/icons/skills/visionlanguage.svg';
+import modeltraining from '../../assets/icons/skills/modeltraining.svg';
+import modelevaluation from '../../assets/icons/skills/modelevaluation.svg';
+import trajectoryprediction from '../../assets/icons/skills/trajectoryprediction.svg';
 
 export interface SkillsViewProps {}
 
@@ -141,6 +151,43 @@ const SKILL_CATEGORIES: SkillCategory[] = [
             { name: 'OpenCV', icon: opencv },
             { name: 'YOLOv8', icon: ultralytics },
             { name: 'NumPy', icon: numpy },
+            {
+                name: 'Vision-Language Models',
+                icon: visionlanguage,
+                color: '#5c3ee8',
+            },
+            {
+                name: 'Model Training & Inference',
+                icon: modeltraining,
+                color: '#ee4c2c',
+            },
+            {
+                name: 'Model Evaluation',
+                icon: modelevaluation,
+                color: '#2e7d32',
+            },
+            {
+                name: 'Trajectory Prediction',
+                icon: trajectoryprediction,
+                color: '#e8710a',
+            },
+        ],
+    },
+    {
+        title: 'GPU & Performance',
+        skills: [
+            { name: 'CUDA Kernels', icon: cudakernels, color: '#76b900' },
+            { name: 'Nsight Systems', icon: nvidia },
+            { name: 'Nsight Compute', icon: nvidia },
+            { name: 'PyTorch Profiler', icon: pytorch },
+            { name: 'CUDA Events', icon: cudaevents, color: '#76b900' },
+            { name: 'GPU Profiling', icon: gpuprofiling, color: '#5e9400' },
+            { name: 'FP16/BF16', icon: lowprecision, color: '#00897b' },
+            {
+                name: 'Multithreading',
+                icon: multithreading,
+                color: '#6d4aff',
+            },
         ],
     },
     {
@@ -207,6 +254,7 @@ const SKILL_CATEGORIES: SkillCategory[] = [
             { name: 'AWS', icon: aws },
             { name: 'Git', icon: git },
             { name: 'CI/CD', icon: githubactions },
+            { name: 'PyTest', icon: pytest },
             { name: 'Containers', icon: containers, color: '#0db7ed' },
             { name: 'OAuth 2.0', icon: oauth2, color: '#1e8e3e' },
         ],
