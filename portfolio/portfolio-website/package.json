@@ -55,8 +55,9 @@
         "@types/stats.js": "^0.17.0",
         "@types/three": "^0.138.0"
     },
-    "comment_overrides": "Pin @types/node to a version compatible with TypeScript 4.9. A fresh install otherwise pulls @types/node v26 (transitively via clean-webpack-plugin), whose ffi.d.ts uses syntax TS 4.9 cannot parse and the build fails with ~50 errors inside node_modules.",
+    "comment_overrides": "Pin @types/node to a version compatible with TypeScript 4.9. A fresh install otherwise pulls @types/node v26 (transitively via clean-webpack-plugin), whose ffi.d.ts uses syntax TS 4.9 cannot parse and the build fails with ~50 errors inside node_modules. Pin csstype to 3.2.3: 3.2.4 adds SVG properties to CSSProperties that framer-motion 6's MotionStyle rejects (TS2322 on style={...} in HelpPrompt.tsx and InterfaceUI.tsx). CI installs without a lockfile, so it picked up 3.2.4 and the deploy failed.",
     "overrides": {
-        "@types/node": "^18.19.0"
+        "@types/node": "^18.19.0",
+        "csstype": "3.2.3"
     }
 }
